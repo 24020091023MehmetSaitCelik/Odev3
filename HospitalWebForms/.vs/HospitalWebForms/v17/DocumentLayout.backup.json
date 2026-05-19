@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\clinics.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:clinics.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\dailyschedule.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:dailyschedule.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\dailyschedule.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:dailyschedule.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\patienthistory.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:patienthistory.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\patienthistory.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:patienthistory.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\createappointment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:createappointment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\createappointment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:createappointment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\doctors.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:doctors.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\doctors.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:doctors.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\clinics.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:clinics.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|c:\\users\\mehmet sait\\source\\repos\\hospitalwebforms\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37B7E78B-01C3-4245-AFA0-618FFC906D00}|HospitalWebForms.csproj|solutionrelative:dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DailySchedule.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\DailySchedule.aspx.cs",
+              "RelativeDocumentMoniker": "DailySchedule.aspx.cs",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\DailySchedule.aspx.cs",
+              "RelativeToolTip": "DailySchedule.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T22:32:38.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DailySchedule.aspx",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\DailySchedule.aspx",
+              "RelativeDocumentMoniker": "DailySchedule.aspx",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\DailySchedule.aspx",
+              "RelativeToolTip": "DailySchedule.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-19T22:32:07.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PatientHistory.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\PatientHistory.aspx.cs",
+              "RelativeDocumentMoniker": "PatientHistory.aspx.cs",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\PatientHistory.aspx.cs",
+              "RelativeToolTip": "PatientHistory.aspx.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAQwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T22:31:49.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientHistory.aspx",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\PatientHistory.aspx",
+              "RelativeDocumentMoniker": "PatientHistory.aspx",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\PatientHistory.aspx",
+              "RelativeToolTip": "PatientHistory.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-19T22:31:34.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateAppointment.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\CreateAppointment.aspx.cs",
+              "RelativeDocumentMoniker": "CreateAppointment.aspx.cs",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\CreateAppointment.aspx.cs",
+              "RelativeToolTip": "CreateAppointment.aspx.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T22:31:17.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateAppointment.aspx",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\CreateAppointment.aspx",
+              "RelativeDocumentMoniker": "CreateAppointment.aspx",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\CreateAppointment.aspx",
+              "RelativeToolTip": "CreateAppointment.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-19T22:31:05.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Clinics.aspx",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Clinics.aspx",
+              "RelativeDocumentMoniker": "Clinics.aspx",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Clinics.aspx",
+              "RelativeToolTip": "Clinics.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-19T22:29:48.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Doctors.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Doctors.aspx.cs",
+              "RelativeDocumentMoniker": "Doctors.aspx.cs",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Doctors.aspx.cs",
+              "RelativeToolTip": "Doctors.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T22:30:49.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Doctors.aspx",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Doctors.aspx",
+              "RelativeDocumentMoniker": "Doctors.aspx",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Doctors.aspx",
+              "RelativeToolTip": "Doctors.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-19T22:30:36.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Clinics.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Clinics.aspx.cs",
+              "RelativeDocumentMoniker": "Clinics.aspx.cs",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\Clinics.aspx.cs",
+              "RelativeToolTip": "Clinics.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T22:30:05.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DBHelper.cs",
+              "DocumentMoniker": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\DBHelper.cs",
+              "RelativeDocumentMoniker": "DBHelper.cs",
+              "ToolTip": "C:\\Users\\MEHMET SAIT\\source\\repos\\HospitalWebForms\\DBHelper.cs*",
+              "RelativeToolTip": "DBHelper.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T22:28:45.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
